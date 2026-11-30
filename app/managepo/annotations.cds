@@ -31,7 +31,7 @@ annotate service.POSet with @(
             $Type: 'UI.DataFieldForAction',
             Action: 'CatalogService.boost',
             Label: 'boost',
-            Inline: false
+            Inline: true
         },
 
         {
