@@ -8,7 +8,7 @@
   "devDependencies": {
     "@cap-js/sqlite": "^3",
     "@sap/dev-cap-tools": "^1.31.0",
-    "cds-plugin-ui5": "^0.17.0"
+    "cds-plugin-ui5": "^0.13.2"
   },
   "scripts": {
     "start": "cds-serve",
