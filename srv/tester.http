@@ -100,7 +100,7 @@ Content-Type: application/json
 
 ###GET All Employee Data - SELECT * FROM employees
 http://localhost:4004/odata/v4/CatalogService/EmployeeSet
-Authorization: Basic alice
+Authorization: Basic anubhav:anubhav
 
 
 
