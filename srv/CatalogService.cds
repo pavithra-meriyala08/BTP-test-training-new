@@ -3,7 +3,16 @@ using { anubhav.db.master, anubhav.db.transaction } from '../db/datamodel';
 service CatalogService @(path:'CatalogService', requires: 'authenticated-user') {
 
     //suport all CRUD - Create, Read, Update, Delete CRUD
-    entity EmployeeSet as projection on master.employees;
+    entity EmployeeSet 
+        //Authorization
+        @( restrict : [
+            {grant: ['READ'], to: 'Viewer',
+                    where: 'bankName = $user.Spiderman'
+            },
+            {grant: ['WRITE'], to: 'Admin'}
+        ])
+
+    as projection on master.employees;
     entity ProductSet as projection on master.product;
     entity BusinessPartnerSet as projection on master.businesspartner;
     entity AddressSet as projection on master.address;

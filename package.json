@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "type": "module",
   "dependencies": {
-    "@sap/cds": "^10"
+    "@sap/cds": "^10",
+    "@sap/xssec": "^4"
   },
   "devDependencies": {
     "@cap-js/sqlite": "^3",
@@ -18,27 +19,33 @@
     "requires": {
       "auth": {
         "[development]": {
-                        "kind": "mocked",
-                        "users": {
-                          "anubhav": {
-                            "password": "anubhav",
-                            "roles": [],
-                            "attr": {}
-                          },
-                          "sami": {
-                            "password": "sami",
-                            "roles": [],
-                            "attr": {}
-                          }
-                        }
-                      },
+          "kind": "mocked",
+          "users": {
+            "anubhav": {
+              "password": "anubhav",
+              "roles": ["Viewer"],
+              "attr": {
+                "Spiderman": ["My Bank of London"]
+              }
+            },
+            "sami": {
+              "password": "sami",
+              "roles": [],
+              "attr": {}
+            }
+          }
+        },
         "[production]": {
-                    "kind": "xsuaa"
+          "kind": "xsuaa"
+        }
+      },
+      "[production]": {
+        "auth": {
+          "kind": "xsuaa"
         }
       }
     }
   },
-
   "private": true,
   "workspaces": [
     "app/*"
