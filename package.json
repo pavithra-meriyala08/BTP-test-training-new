@@ -14,6 +14,31 @@
     "start": "cds-serve",
     "watch-managepo": "cds watch --open purchaseorder.managepo/index.html?sap-ui-xx-viewCache=false --livereload false"
   },
+  "cds": {
+    "requires": {
+      "auth": {
+        "[development]": {
+                        "kind": "mocked",
+                        "users": {
+                          "anubhav": {
+                            "password": "anubhav",
+                            "roles": [],
+                            "attr": {}
+                          },
+                          "sami": {
+                            "password": "sami",
+                            "roles": [],
+                            "attr": {}
+                          }
+                        }
+                      },
+        "[production]": {
+                    "kind": "xsuaa"
+        }
+      }
+    }
+  },
+
   "private": true,
   "workspaces": [
     "app/*"

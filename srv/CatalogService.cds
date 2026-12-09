@@ -1,6 +1,6 @@
 using { anubhav.db.master, anubhav.db.transaction } from '../db/datamodel';
 
-service CatalogService @(path:'CatalogService') {
+service CatalogService @(path:'CatalogService', requires: 'authenticated-user') {
 
     //suport all CRUD - Create, Read, Update, Delete CRUD
     entity EmployeeSet as projection on master.employees;
