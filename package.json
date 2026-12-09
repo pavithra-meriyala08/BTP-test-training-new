@@ -1,8 +1,9 @@
 {
-  "name": "mycapapp",
+  "name": "pavithra-app",
   "version": "1.0.0",
   "type": "module",
   "dependencies": {
+    "@cap-js/hana": "^3",
     "@sap/cds": "^10",
     "@sap/xssec": "^4"
   },
@@ -23,9 +24,13 @@
           "users": {
             "anubhav": {
               "password": "anubhav",
-              "roles": ["Viewer"],
+              "roles": [
+                "Viewer"
+              ],
               "attr": {
-                "Spiderman": ["My Bank of London"]
+                "Spiderman": [
+                  "My Bank of London"
+                ]
               }
             },
             "sami": {
